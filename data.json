@@ -1,0 +1,204 @@
+{
+  "users": {
+    "zawodnik@test.pl": {
+      "email": "zawodnik@test.pl",
+      "password": "Test1234",
+      "role": "user",
+      "firstName": "Jan",
+      "lastName": "Zawodnik",
+      "phone": "123456789",
+      "birthDate": "2008-06-17",
+      "group": "B",
+      "carnet_valid_to": "2026-02-28",
+      "carnet_group": "B",
+      "carnet_term": 1,
+      "carnet_price": 150
+    },
+    "trener@test.pl": {
+      "email": "trener@test.pl",
+      "password": "Test1234",
+      "role": "trener",
+      "firstName": "Adam",
+      "lastName": "Trener",
+      "phone": "987654321",
+      "birthDate": "1990-03-20",
+      "group": "Wszyscy",
+      "carnet_valid_to": "2026-12-31",
+      "carnet_group": "",
+      "carnet_term": 0,
+      "carnet_price": 0
+    },
+    "adam@nowak.pl": {
+      "email": "adam@nowak.pl",
+      "password": "12345678",
+      "role": "user",
+      "firstName": "Adam",
+      "lastName": "Nowak",
+      "phone": "846391573",
+      "birthDate": "2013-08-31",
+      "group": "A",
+      "carnet_valid_to": "2026-12-31",
+      "carnet_group": "A",
+      "carnet_term": 1,
+      "carnet_price": 100
+    }
+  },
+  "messages": {
+    "adam@nowak.pl_zawodnik@test.pl": [
+      {
+        "from": "zawodnik@test.pl",
+        "fromName": "Jan Zawodnik",
+        "to": "adam@nowak.pl",
+        "text": "Cześć",
+        "timestamp": "17:47"
+      },
+      {
+        "from": "adam@nowak.pl",
+        "fromName": "Adam Nowak",
+        "to": "zawodnik@test.pl",
+        "text": "Siema",
+        "timestamp": "17:47"
+      }
+    ],
+    "trener@test.pl_zawodnik@test.pl": [
+      {
+        "from": "zawodnik@test.pl",
+        "fromName": "Jan Zawodnik",
+        "to": "trener@test.pl",
+        "text": "jopidi",
+        "timestamp": "17:47"
+      }
+    ]
+  },
+  "news": [
+    {
+      "id": 1769705570896,
+      "type": "training",
+      "author": "Adam Trener",
+      "authorRole": "trener",
+      "text": "🥋 Przygotowanie - 6.01.2026 o 18:00 (60min)",
+      "timestamp": "29.01.2026, 17:52:50",
+      "targetGroup": "B"
+    },
+    {
+      "id": 1769705554170,
+      "type": "training",
+      "author": "Adam Trener",
+      "authorRole": "trener",
+      "text": "🥋 Kata - 6.01.2026 o 11:30 (60min)",
+      "timestamp": "29.01.2026, 17:52:34",
+      "targetGroup": "A"
+    },
+    {
+      "id": 1769705532718,
+      "type": "training",
+      "author": "Adam Trener",
+      "authorRole": "trener",
+      "text": "🥋 Kumite - 4.01.2026 o 18:30 (90min)",
+      "timestamp": "29.01.2026, 17:52:12",
+      "targetGroup": "A"
+    },
+    {
+      "id": 1769705408505,
+      "type": "news",
+      "author": "Adam Trener",
+      "authorRole": "trener",
+      "text": "Witam",
+      "timestamp": "29.01.2026, 17:50:08",
+      "targetGroup": "Wszyscy"
+    },
+    {
+      "id": 1769696675572,
+      "type": "news",
+      "author": "Adam Trener",
+      "authorRole": "trener",
+      "text": "TestA",
+      "timestamp": "29.01.2026, 15:24:35",
+      "targetGroup": "A"
+    },
+    {
+      "id": 1769696666167,
+      "type": "news",
+      "author": "Adam Trener",
+      "authorRole": "trener",
+      "text": "TestB",
+      "timestamp": "29.01.2026, 15:24:26",
+      "targetGroup": "B"
+    }
+  ],
+  "trainings": {
+    "A": [
+      "Poniedziałek 18:00",
+      "Środa 18:00",
+      "Piątek 19:00"
+    ],
+    "B": [
+      "Wtorek 17:00",
+      "Czwartek 17:00"
+    ],
+    "C": [
+      "Poniedziałek 19:00",
+      "Środa 19:00"
+    ],
+    "Zaawansowani": [
+      "Poniedziałek 20:00",
+      "Środa 20:00",
+      "Piątek 20:00"
+    ]
+  },
+  "trainingTypes": [
+    "Kata",
+    "Kumite",
+    "Kihon",
+    "Przygotowanie",
+    "Siła",
+    "Giętkość"
+  ],
+  "schedule": {
+    "A": {
+      "2026-01-04": {
+        "hour": 18,
+        "minute": 30,
+        "duration": 90,
+        "type": "Kumite",
+        "attendees": [],
+        "notes": "Kumite + Silowy"
+      },
+      "2026-01-06": {
+        "hour": 11,
+        "minute": 30,
+        "duration": 60,
+        "type": "Kata",
+        "attendees": [],
+        "notes": "Tiruriru"
+      }
+    },
+    "B": {
+      "2026-01-06": {
+        "hour": 18,
+        "minute": 0,
+        "duration": 60,
+        "type": "Przygotowanie",
+        "attendees": [],
+        "notes": ""
+      }
+    }
+  },
+  "groups": {
+    "A": [
+      "adam@nowak.pl"
+    ],
+    "B": [
+      "zawodnik@test.pl"
+    ],
+    "Zaawansowani": []
+  },
+  "competitions": [
+    {
+      "id": 1769696759123,
+      "name": "Zawody Krosno",
+      "date": "2026-02-19",
+      "createdAt": "29.01.2026, 15:25:59"
+    }
+  ]
+}
